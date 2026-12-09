@@ -1,0 +1,1 @@
+Add a visible "next badge in N check-ins" progress bar on each profile that unlocks one-tap minting the moment it fills, so users return daily to close the gap and mint the badge as soon as they qualify.
